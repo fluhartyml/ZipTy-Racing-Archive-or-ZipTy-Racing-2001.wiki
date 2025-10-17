@@ -9,7 +9,7 @@ E-commerce website developed for Zip-Ty Racing, a motorcycle parts and accessori
 **Project Type:** Commissioned Client Work  
 **Year:** 2000-2001  
 **Status:** Historical Archive (site redesigned since)  
-**Live Archive:** [Wayback Machine - May 15, 2001](https://web.archive.org/web/20010515230911/http://www.ziptyracing.com/)
+**Live Archive:** <a href="https://web.archive.org/web/20010515230911/http://www.ziptyracing.com/" target="_blank">Wayback Machine - May 15, 2001</a>
 
 -----
 
@@ -17,7 +17,7 @@ E-commerce website developed for Zip-Ty Racing, a motorcycle parts and accessori
 
 **Zip-Ty Racing** was founded in 2001 by Ty Davis, an AMA Hall of Fame motorcycle racer. The company specializes in high-performance motorcycle parts and accessories, particularly for motocross and off-road racing.
 
-The business continues to operate successfully today at [ziptyracing.com](https://ziptyracing.com), though the website has been redesigned multiple times since this original implementation.
+The business continues to operate successfully today at <a href="https://ziptyracing.com" target="_blank">ziptyracing.com</a>, though the website has been redesigned multiple times since this original implementation.
 
 -----
 
@@ -97,8 +97,8 @@ The website successfully launched Zip-Ty Racing’s online presence and contribu
 
 ### Wayback Machine Captures
 
-**May 15, 2001 - Initial Launch**
-[View Archive](https://web.archive.org/web/20010515230911/http://www.ziptyracing.com/)
+**May 15, 2001 - Initial Launch**  
+<a href="https://web.archive.org/web/20010515230911/http://www.ziptyracing.com/" target="_blank">View Archive</a>
 
 *Note: Some images may not display in archived versions due to Wayback Machine capture limitations*
 
@@ -176,7 +176,7 @@ This project represents the foundation of web development skills that evolved in
 
 **Original Site:** Archived  
 **Client Business:** Still operating successfully  
-**Current Website:** [ziptyracing.com](https://ziptyracing.com) (redesigned)  
+**Current Website:** <a href="https://ziptyracing.com" target="_blank">ziptyracing.com</a> (redesigned)  
 **Legacy Preserved:** Wayback Machine archives
 
 -----
@@ -189,7 +189,7 @@ This project was part of early web development work that included:
 - Hobby web development projects
 - Early internet presence building
 
-*For more information about my current work, see my [GitHub profile](https://github.com/fluhartyml)*
+*For more information about my current work, see my <a href="https://github.com/fluhartyml" target="_blank">GitHub profile</a>*
 
 -----
 
