@@ -1,4 +1,6 @@
-# Zip-Ty Racing E-Commerce Website
+# Zip-Ty Racing TY Davis E-Commerce Website
+![Image](https://github.com/user-attachments/assets/fe93acd7-1afb-492f-b74c-7e2f9e426885)
+
 
 **Legacy Web Development Project (2000-2001)**
 
